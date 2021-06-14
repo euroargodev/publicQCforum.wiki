@@ -2,6 +2,13 @@
 
 You can find the official Delayed Mode QC documentation here: [http://www.argodatamgt.org/DMQC](http://www.argodatamgt.org/DMQC)
 
+[Argo quality control manual for CTD and trajectory data] (http://dx.doi.org/10.13155/33951)
+[Argo quality control manual for dissolved oxygen concentration] (https://doi.org/10.13155/465429
+[BGC-Argo quality control Manual for biogeochemical data] (http://dx.doi.org/10.13155/40879)
+[BGC-Argo quality control manual for Chlorophyll-A concentration] (http://dx.doi.org/10.13155/35385)
+
+and of course the  [Argo user’s manual](https://archimer.ifremer.fr/doc/00187/29825/)
+
 ## Tools for QC
 
 From the ADMT webpage, we can list:
