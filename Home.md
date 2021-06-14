@@ -1,5 +1,9 @@
 # Public QC forum wiki
 
+
+The fist documento to read is the [DMQC Cookbook for Core Argo parameters](https://archimer.ifremer.fr/doc/00678/78994/)
+
+
 You can find the official Delayed Mode QC documentation here: [http://www.argodatamgt.org/DMQC](http://www.argodatamgt.org/DMQC)
 
 * [Argo quality control manual for CTD and trajectory data](http://dx.doi.org/10.13155/33951)
