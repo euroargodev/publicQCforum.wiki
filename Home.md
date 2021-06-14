@@ -21,12 +21,13 @@ and of course the  [Argo user’s manual](https://archimer.ifremer.fr/doc/00187/
 
 ### Visualization tools 
 
+- On-line fleet monitoring from Euro-Argo, to find out about a float: basic plots, technical and metadata informations​ [https://fleetmonitoring.euro-argo.eu/dashboard](https://fleetmonitoring.euro-argo.eu/dashboard)
 
-- [On-line fleet monitoring from Euro-Argo, to find out about a float: basic plots, technical and metadata informations​](https://fleetmonitoring.euro-argo.eu/dashboard)
-
-- [Git hub repository for Matlab Profiles Visualization (MPV). It is a tool that reads the Argo NetCDF files, converts the files in MATLAB format, allows Argo profiles selection, produces graphs of temperature and salinity, performs a tailored comparison between the float and reference profiles and provides the main information of float profiles](https://github.com/euroargodev/matlab_profiles_visualization)
+- Git hub repository for Matlab Profiles Visualization (MPV). It is a tool that reads the Argo NetCDF files, converts the files in MATLAB format, allows Argo profiles selection, produces graphs of temperature and salinity, performs a tailored comparison between the float and reference profiles and provides the main information of float profiles [https://github.com/euroargodev/matlab_profiles_visualization](https://github.com/euroargodev/matlab_profiles_visualization)
 
 - The GitHub repository for the PMEL GUI (https://github.com/ArgoDMQC/PMEL_GUI)
+
 - The visual quality control for Argo NetCDF data files Scoop-Argo : https://www.seanoe.org/data/00374/48531/
+
 - To obtain a refined estimate of Cpcor_new in delayed mode (https://github.com/ArgoDMQC/DM_CPcor)
 
